@@ -1,11 +1,30 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "maple",
-  "name": "Documentation",
+  "name": "Monolith",
   "colors": {
-    "primary": "#FF7230",
-    "light": "#FB923C",
-    "dark": "#EA580C"
+    "primary": "#B04A17",
+    "light": "#FF7230",
+    "dark": "#B04A17"
+  },
+  "appearance": {
+    "default": "light",
+    "strict": true
+  },
+  "background": {
+    "color": {
+      "light": "#F0EEE6",
+      "dark": "#1A1A1A"
+    }
+  },
+  "fonts": {
+    "heading": {
+      "family": "Lora",
+      "weight": 500
+    },
+    "body": {
+      "family": "Inter"
+    }
   },
   "favicon": "/favicon.svg",
   "navigation": {
@@ -100,5 +119,16 @@
   "footer": {
     "socials": {}
   },
-  "description": "Monolith protocol documentation"
+  "description": "Monolith protocol documentation",
+  "seo": {
+    "metatags": {
+      "og:site_name": "Monolith Docs",
+      "og:image": "https://docs.monolith.market/images/og-default.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "twitter:card": "summary_large_image",
+      "twitter:site": "@MonolithMarket",
+      "twitter:image": "https://docs.monolith.market/images/og-default.png"
+    }
+  }
 }
